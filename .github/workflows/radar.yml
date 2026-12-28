@@ -23,7 +23,7 @@ jobs:
           TRAVELPAYOUTS_TOKEN: ${{ secrets.TRAVELPAYOUTS_TOKEN }}
           TG_TOKEN: ${{ secrets.TG_TOKEN }}
           TG_CHAT: ${{ secrets.TG_CHAT }}
-          ZELJE: "BKK:450, PEK:350"
+          
           PAD: "30"
           PLAFON: "0"
           PROBA: ${{ github.event_name == 'workflow_dispatch' }}
